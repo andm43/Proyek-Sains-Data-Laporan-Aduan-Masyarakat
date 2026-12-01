@@ -1,0 +1,14 @@
+# Data asli SP4N-LAPOR berisi data pribadi warga: jangan pernah di-commit
+*.xlsx
+*.xls
+sp4n-lapor_*.csv
+
+# Rahasia
+.streamlit/secrets.toml
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
